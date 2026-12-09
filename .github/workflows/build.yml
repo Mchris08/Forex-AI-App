@@ -9,25 +9,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v3
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v3
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '22'
-
-      - name: Install dependencies
-        run: npm install
-
-      - name: Setup EAS
-        uses: expo/expo-github-action@v8
+      - uses: expo/expo-github-action@v8
         with:
           eas-version: latest
           token: ${{ secrets.EXPO_TOKEN }}
-
-      - name: Initialize EAS Project
-        run: eas init --force --non-interactive
-
-      - name: Build APK
-        run: eas build --platform android --profile preview --non-interactive --clear-cache
+      - run: npm install --legacy-peer-deps
+      - run: eas build --platform android --profile preview --non-interactive --clear-cache

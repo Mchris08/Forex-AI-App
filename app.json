@@ -1,26 +1,15 @@
 {
   "expo": {
-    "name": "Forex-AI-App",
+    "name": "Forex AI",
     "slug": "forex-ai-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#0f172a"
-    },
-    "assetBundlePatterns": [
-      "**/*"
-    ],
-    "ios": {
-      "supportsTablet": true
-    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
     "android": {
-      "package": "com.mchris08.forexaiapp"
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
+      "package": "com.mchris08.forexaiapp",
+      "adaptiveIcon": { "backgroundColor": "#0f172a" }
     }
   }
 }
