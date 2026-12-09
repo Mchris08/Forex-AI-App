@@ -6,11 +6,22 @@
     "owner": "mchris08s-team",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
-    "assetBundlePatterns": ["**/*"],
-    "ios": { "supportsTablet": true },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
     "android": {
       "package": "com.mchris08.forexaiapp",
-      "adaptiveIcon": { "backgroundColor": "#0f172a" }
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9fbd0238-e6e2-45e5-9b5a-a05bfe84bfad"
+      }
     }
   }
 }
