@@ -3,6 +3,7 @@
     "name": "Forex AI",
     "slug": "forex-ai-app",
     "version": "1.0.0",
+    "owner": "mchris08s-team",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "assetBundlePatterns": ["**/*"],
