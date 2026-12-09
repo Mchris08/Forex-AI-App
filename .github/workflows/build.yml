@@ -26,5 +26,8 @@ jobs:
           eas-version: latest
           token: ${{ secrets.EXPO_TOKEN }}
 
+      - name: Initialize EAS Project
+        run: eas init --force --non-interactive
+
       - name: Build APK
         run: eas build --platform android --profile preview --non-interactive
