@@ -30,4 +30,4 @@ jobs:
         run: eas init --force --non-interactive
 
       - name: Build APK
-        run: eas build --platform android --profile preview --non-interactive
+        run: eas build --platform android --profile preview --non-interactive --clear-cache
