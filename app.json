@@ -6,11 +6,15 @@
     "owner": "mchris08s-team",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#121212"
+    },
     "assetBundlePatterns": [
       "**/*"
     ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mchris08.forexaiapp"
     },
     "android": {
       "package": "com.mchris08.forexaiapp"
