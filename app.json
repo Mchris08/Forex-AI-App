@@ -13,10 +13,7 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "com.mchris08.forexaiapp",
-      "adaptiveIcon": {
-        "backgroundColor": "#0f172a"
-      }
+      "package": "com.mchris08.forexaiapp"
     },
     "extra": {
       "eas": {
